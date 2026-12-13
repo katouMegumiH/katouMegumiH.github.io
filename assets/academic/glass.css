@@ -470,7 +470,6 @@ body .mountain-footer {width:calc(100% + 2 * var(--edge));margin-inline:calc(-1 
 #tagFilter .tag-count {padding:0;margin-left:6px;font:11px ui-monospace,monospace;color:inherit;background:none;min-width:0}
 #publications {width:100%;display:block}
 #publications .publication {display:grid;position:relative;grid-template-columns:40% minmax(0,1fr);align-items:center;gap:24px;padding:21px 0;border-bottom:1px solid var(--line);isolation:isolate}
-#publications .publication.wide-figure {grid-template-columns:minmax(0,1fr);gap:12px}
 /* Keep paper text and figures above the glass and its moving rim. */
 #publications .publication::before,
 #publications .publication::after {
