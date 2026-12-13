@@ -683,14 +683,18 @@
     button.onclick = () => {
       const image = button.querySelector('img');
       const large = view.querySelector('img');
-      large.src = image.src;
+      large.width = image.getAttribute('width');
+      large.height = image.getAttribute('height');
+      large.src = button.dataset.full;
       large.alt = image.alt;
-      view.querySelector('p span').textContent = image.alt;
+      view.querySelector('.figure-original').href = button.dataset.full;
+      view.querySelector('#figure-caption').textContent = button.dataset.caption;
       view.showModal();
     };
   }
   view.querySelector('button').onclick = () => view.close();
   view.onclick = e => { if (e.target === view) view.close(); };
+  view.onclose = () => view.querySelector('img').removeAttribute('src');
 
   const feedback = document.getElementById('feedback');
   let timer;
