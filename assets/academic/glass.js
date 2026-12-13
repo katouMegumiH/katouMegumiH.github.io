@@ -685,6 +685,7 @@
       const large = view.querySelector('img');
       large.width = image.getAttribute('width');
       large.height = image.getAttribute('height');
+      view.style.setProperty('--ratio', button.style.getPropertyValue('--ratio'));
       large.src = button.dataset.full;
       large.alt = image.alt;
       view.querySelector('.figure-original').href = button.dataset.full;
